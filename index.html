@@ -1,0 +1,77 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Resume Builder</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- PDF Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- FORM SECTION -->
+    <div class="form-section">
+      <h2>Resume Form</h2>
+
+      <input type="text" id="name" placeholder="Enter Name">
+
+      <input type="email" id="email" placeholder="Enter Email">
+
+      <input type="text" id="phone" placeholder="Enter Phone">
+
+      <textarea id="about" placeholder="About You"></textarea>
+
+      <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+
+      <textarea id="education" placeholder="Education"></textarea>
+
+      <textarea id="experience" placeholder="Experience"></textarea>
+
+      <button onclick="generateResume()">Generate Resume</button>
+
+      <button onclick="downloadPDF()">Download PDF</button>
+    </div>
+
+
+    <!-- RESUME PREVIEW -->
+    <div class="resume-section" id="resume">
+
+      <div class="header">
+        <h1 id="r-name">Your Name</h1>
+        <p id="r-email">Email</p>
+        <p id="r-phone">Phone</p>
+      </div>
+
+      <div class="block">
+        <h3>About Me</h3>
+        <p id="r-about"></p>
+      </div>
+
+      <div class="block">
+        <h3>Skills</h3>
+        <ul id="r-skills"></ul>
+      </div>
+
+      <div class="block">
+        <h3>Education</h3>
+        <p id="r-education"></p>
+      </div>
+
+      <div class="block">
+        <h3>Experience</h3>
+        <p id="r-experience"></p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
